@@ -1,0 +1,11 @@
+D:\PROJETOS_EMULADOR\javafx-genesis\src\main\java\br\com\emulator\cpu\ALU.java
+D:\PROJETOS_EMULADOR\javafx-genesis\src\main\java\br\com\emulator\cpu\InstructionDecoder.java
+D:\PROJETOS_EMULADOR\javafx-genesis\src\main\java\br\com\emulator\cpu\DecodedInstruction.java
+D:\PROJETOS_EMULADOR\javafx-genesis\src\main\java\br\com\emulator\memory\Memory.java
+D:\PROJETOS_EMULADOR\javafx-genesis\src\main\java\br\com\emulator\cpu\RegisterBank.java
+D:\PROJETOS_EMULADOR\javafx-genesis\src\main\java\br\com\emulator\cpu\CPU68000.java
+D:\PROJETOS_EMULADOR\javafx-genesis\src\main\java\br\com\emulator\cpu\StatusRegister.java
+D:\PROJETOS_EMULADOR\javafx-genesis\src\main\java\br\com\emulator\app\EmulatorMachine.java
+D:\PROJETOS_EMULADOR\javafx-genesis\src\main\java\br\com\emulator\memory\AddressErrorException.java
+D:\PROJETOS_EMULADOR\javafx-genesis\src\main\java\br\com\emulator\ui\MainApp.java
+D:\PROJETOS_EMULADOR\javafx-genesis\src\main\java\br\com\emulator\memory\MemoryBus.java

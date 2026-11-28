@@ -1,0 +1,21 @@
+Vamos desenvolver um emulador de CPU Motorola 68000 em Java, com interface gráfica JavaFX, reproduzindo o funcionamento interno do processador utilizado no Mega Drive (Sega Genesis).
+
+A proposta é construir um projeto didático, mas com uma arquitetura tecnicamente correta, aproximando-se do funcionamento de um processador real.
+
+Não vamos simplesmente criar uma tela que mostra números. A interface JavaFX será conectada ao mecanismo de execução da CPU. Quando uma instrução for executada, veremos os registradores mudarem, a ALU trabalhar, o PC avançar e a memória ser acessada.
+
+
+
+1. Objetivos do projeto
+Vamos implementar:
+Componente	Funcionalidade
+CPU68000	Núcleo principal do processador
+RegisterBank	Registradores D0–D7 e A0–A7
+ProgramCounter	Controle do endereço das instruções
+StatusRegister	Flags e estado do processador
+ALU	Operações aritméticas e lógicas
+MemoryBus	Comunicação entre CPU e memória
+RAM	Armazenamento de dados e instruções
+InstructionDecoder	Decodificação dos opcodes
+InstructionExecutor	Execução das instruções
+JavaFX	Interface gráfica e visualização
