@@ -1,0 +1,12 @@
+br\com\emulator\cpu\ALU$Result.class
+br\com\emulator\cpu\DecodedInstruction.class
+br\com\emulator\cpu\InstructionDecoder.class
+br\com\emulator\cpu\StatusRegister.class
+br\com\emulator\app\EmulatorMachine.class
+br\com\emulator\cpu\ALU.class
+br\com\emulator\memory\Memory.class
+br\com\emulator\cpu\CPU68000.class
+br\com\emulator\memory\AddressErrorException.class
+br\com\emulator\cpu\RegisterBank.class
+br\com\emulator\memory\MemoryBus.class
+br\com\emulator\ui\MainApp.class
