@@ -77,13 +77,13 @@ public final class MOVEQ implements InstructionEncoder {
 	    int opcode = baseOpcode | registerBits | immediateBits;
 	    
 		debugger.logField("Opcode base", baseOpcode, 16);
-//		debugger.logField("Register deslocado", registerBits, 16);
-//		debugger.logField("Immediate mascarado", immediateBits, 16);
+		debugger.logField("Register deslocado", registerBits, 16);
+		debugger.logField("Immediate mascarado", immediateBits, 16);
 //	    
 //		// Combinação dos campos
 //		debugger.logOperation("Combinando os campos com OR (|)");
 //		
-//		debugger.logField("Opcode resultante", opcode, 16);
+		debugger.logField("Opcode resultante", opcode, 16);
 //
 		debugger.endInstruction(opcode);
 
