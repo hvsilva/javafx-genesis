@@ -49,7 +49,6 @@ public final class EmulatorMachine {
 
 		// 3. Escreve os bytes gerados na memória.
 		for (int i = 0; i < machineCode.length; i++) {
-
 			bus.writeByte(PROGRAM_START + i, machineCode[i] & 0xFF);
 		}
 
@@ -58,9 +57,7 @@ public final class EmulatorMachine {
 	}
 
 	public void reset() {
-
 		memory.clear();
-
 		cpu.reset(PROGRAM_START, INITIAL_STACK_POINTER);
 	}
 

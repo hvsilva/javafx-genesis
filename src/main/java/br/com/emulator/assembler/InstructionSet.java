@@ -24,8 +24,8 @@ public final class InstructionSet {
 	private void registerDefaults() {
 		register("MOVEQ", new MOVEQ(debugger));
 		register("ADD.L", new ADD());
-		register("STOP", new STOP());
-		register("NOP", new NOP());
+		register("STOP",  new STOP());
+		register("NOP",   new NOP());
 		register("SUB.L", new SUB());
 	}
 
